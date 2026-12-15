@@ -1,0 +1,16 @@
+{
+	"name": "my-adf-Learning-path",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "00706818-1fdd-46fb-9ab8-7f64c93bf302",
+		"tenantId": "04dee13e-e2f6-46fe-8c52-5ec19b4734f6"
+	}
+}
