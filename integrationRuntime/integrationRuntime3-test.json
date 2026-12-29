@@ -1,0 +1,6 @@
+{
+	"name": "integrationRuntime3-test",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
